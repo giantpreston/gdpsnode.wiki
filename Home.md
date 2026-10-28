@@ -1,1 +1,4 @@
-Welcome to the gdpsnode wiki!
+- [First steps and setup](SETUP.md)
+- Read the [GDPS Switcher setup guide](GDPS_SWITCHER.md)
+- Read the [plugin development guide](PLUGIN_DEVELOPMENT.md)
+- Contribute to the project using the [contribution guide](CONTRIBUTING.md)
